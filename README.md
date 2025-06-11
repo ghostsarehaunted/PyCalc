@@ -1,6 +1,8 @@
 # PyCalc
 Basic calculator in Python
 
+For those wondering, PyCalc was originally featured on another project of mine called PyOS. This is a fork of that version, made to work well standalone.
+
 Currently Linux only, Windows .exe coming soon
 
 In Linux, you can start up PyCalc in two ways

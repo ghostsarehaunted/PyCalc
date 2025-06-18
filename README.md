@@ -14,7 +14,6 @@ Option 1: Start PyCalc.py in the terminal
 3. Open the new folder in your terminal
 4. Enter "python3 PyCalc.py" in the terminal
 -------------------------------------------------------------------------
-
 Option 2: Use Launcher.sh
 ---------------------------------------------------------------
 1. Click the green "Code" button and click "Download ZIP"
